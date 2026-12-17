@@ -1,4 +1,5 @@
 """Billing agent for the Trustabl Discover live check. Test data, never run."""
+import os
 import subprocess
 
 from agents import Agent, function_tool
