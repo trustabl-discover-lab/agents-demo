@@ -2,6 +2,9 @@
 import subprocess
 
 from agents import Agent, function_tool
+from agents.mcp import MCPServerStdio
+
+invoices_server = MCPServerStdio(params={"command": "python", "args": ["notes_server.py"]})
 
 
 @function_tool
@@ -14,5 +17,6 @@ billing_agent = Agent(
     name="Billing agent",
     instructions="Help the billing team export invoices.",
     tools=[export_invoices],
+    mcp_servers=[invoices_server],
     model="gpt-4.1-mini",
 )
