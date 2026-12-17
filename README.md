@@ -11,3 +11,5 @@ in production and nothing holds a real secret.
 | `notes_server.py` | A small MCP server |
 | `.mcp.json` | MCP servers for a coding agent |
 | `.github/workflows/model-triage.yml` | A workflow that calls a model API with a secret named `OPENAI_API_KEY` (not set) |
+
+This repo also runs [Trustabl Discover](https://github.com/trustabl/shadow-ai) on every push and pull request, and uploads its SARIF report to code scanning.
