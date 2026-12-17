@@ -1,0 +1,22 @@
+name: Model triage
+
+# Test data for Trustabl Discover. It never runs: it can only be started by
+# hand, and the secret it names is not set.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask a model to label a ticket
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          curl -sS https://api.openai.com/v1/responses \
+            -H "Authorization: Bearer $OPENAI_API_KEY" \
+            -H "Content-Type: application/json" \
+            -d '{"model": "gpt-4.1-mini", "input": "Label this ticket: the export button does nothing."}'
