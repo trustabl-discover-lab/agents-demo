@@ -1,3 +1,6 @@
+# Support agent for the demo store.
+# It answers order questions and can run a diagnostics command.
+# Edit with care: the diagnostics tool runs a shell command.
 """Support agent for the Trustabl Discover live check. Test data, never run."""
 import subprocess
 

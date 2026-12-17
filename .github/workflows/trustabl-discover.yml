@@ -23,7 +23,7 @@ jobs:
       - name: Install Trustabl Discover (built from source, no release yet)
         working-directory: ${{ runner.temp }}
         run: |
-          REF=52fbc5be48f582defe0ac0a2c884d3f89557b8b1
+          REF=5999d5303da104f70c2f3fd794ef3ec52e57fa64
           git clone --quiet https://github.com/trustabl/shadow-ai.git discover-src
           git -C discover-src checkout --quiet "$REF"
           (cd discover-src && go build -trimpath -o "$RUNNER_TEMP/trustabl-discover" ./cmd/trustabl-discover)
