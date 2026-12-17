@@ -15,3 +15,5 @@ in production and nothing holds a real secret.
 This repo also runs [Trustabl Discover](https://github.com/trustabl/shadow-ai) on every push and pull request, and uploads its SARIF report to code scanning.
 
 The repo has two agents with tools: a support agent that can run a diagnostics shell command, and a research graph.
+
+Run `trustabl-discover --repo .` to list the agents in this repo.
